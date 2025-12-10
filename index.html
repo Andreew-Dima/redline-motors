@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedLine Motors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <img src="img/logo.png" alt="RedLine Motors" class="logo">
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#hero">Головна</a></li>
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><a href="#advantages">Переваги</a></li>
+                    <li><a href="#contacts">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container hero__container">
+                <div class="hero__text">
+                    <h1>Сучасні автомобілі<br>для будь-яких потреб</h1>
+                    <div class="hero__buttons">
+                        <a href="#catalog" class="btn">Переглянути каталог</a>
+                        <a href="#form" class="btn">Замовити консультацію</a>
+                        <a href="#contacts" class="btn">Служба підтримки</a>
+                    </div>
+                </div>
+                <div class="hero__image">
+                     <img src="img/hero-car.png" alt="Main Car">
+                </div>
+            </div>
+        </section>
+
+        <section id="catalog" class="section">
+            <div class="container">
+                <h2 class="section-title">Популярні авто в цьому місяці</h2>
+                <div class="catalog__grid">
+                    <div class="car-card">
+                        <img src="img/car1.png" alt="BMW X5" class="car-card__img">
+                        <h3 class="car-card__title">BMW X5 (E70) 2011</h3>
+                        <p class="car-card__price">Від 12 550$</p>
+                        <button class="btn btn--small" onclick="openCarModal(1)">ДЕТАЛЬНІШЕ</button>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="img/car2.png" alt="Mercedes" class="car-card__img">
+                        <h3 class="car-card__title">Mercedes-Benz B-Class</h3>
+                        <p class="car-card__price">Від 12 800$</p>
+                        <button class="btn btn--small" onclick="openCarModal(2)">ДЕТАЛЬНІШЕ</button>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="img/car3.png" alt="Toyota" class="car-card__img">
+                        <h3 class="car-card__title">Toyota Camry 2020</h3>
+                        <p class="car-card__price">Від 27 800$</p>
+                        <button class="btn btn--small" onclick="openCarModal(3)">ДЕТАЛЬНІШЕ</button>
+                    </div>
+
+                    <div class="car-card">
+                        <img src="img/car4.png" alt="Audi" class="car-card__img">
+                        <h3 class="car-card__title">Audi A4 — 2022</h3>
+                        <p class="car-card__price">Від 36 000$</p>
+                        <button class="btn btn--small" onclick="openCarModal(4)">ДЕТАЛЬНІШЕ</button>
+                    </div>
+
+                     <div class="car-card">
+                        <img src="img/car5.png" alt="BMW X5 New" class="car-card__img">
+                        <h3 class="car-card__title">BMW X5 — 2021</h3>
+                        <p class="car-card__price">Від 50 500$</p>
+                        <button class="btn btn--small" onclick="openCarModal(5)">ДЕТАЛЬНІШЕ</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="advantages" class="section">
+            <div class="container">
+                <h2 class="section-title">Наші переваги</h2>
+                <div class="features__grid">
+                    <div class="feature-item">
+                        <img src="img/icon1.png" alt="Trade-In" class="feature-icon">
+                        <h3>Trade-In<br>(Обмін авто)</h3>
+                    </div>
+                    <div class="feature-item">
+                        <img src="img/icon2.png" alt="Credit" class="feature-icon">
+                        <h3>Кредитування<br>(Розстрочка)</h3>
+                    </div>
+                    <div class="feature-item">
+                        <img src="img/icon3.png" alt="Warranty" class="feature-icon">
+                        <h3>Гарантія<br>(Перевірені авто)</h3>
+                    </div>
+                    <div class="feature-item">
+                        <img src="img/icon4.png" alt="Fast" class="feature-icon">
+                        <h3>Швидке<br>оформлення</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="form" class="section--red">
+            <div class="container">
+                <h2 class="white-text">ЗАЛИШИЛИСЬ ПИТАННЯ?</h2>
+                <form class="contact-form" id="consultationForm">
+                    <input type="text" placeholder="Ваше ім'я" required>
+                    <input type="tel" placeholder="Номер телефону" required>
+                    <button type="submit" class="btn btn--black">НАДІСЛАТИ</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts" class="footer">
+        <div class="container footer__container">
+            <div class="footer__info">
+                <h3>Контакти</h3>
+                <p>м. Харків, вул. Героїв Праці, 12</p>
+                <p>+380 67 123 45 67</p>
+                <p>info@redlinemotors.ua</p>
+                <br>
+                <h3>Соц. мережі</h3>
+                <div class="socials">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">TikTok</a>
+                </div>
+            </div>
+            <div id="map" class="map-container"></div>
+        </div>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal__content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal__img-block">
+                <img id="m-img" src="" alt="Auto" class="modal__img">
+            </div>
+            <div class="modal__info">
+                <h2 id="m-name">CAR NAME</h2>
+                <h3 id="m-year">YEAR</h3>
+                <div class="specs" id="m-specs"></div>
+                <div class="price-big" id="m-price">ЦІНА: 0$</div>
+                <button class="btn full-width-btn">ЗАМОВИТИ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
